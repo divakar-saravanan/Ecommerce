@@ -26,7 +26,7 @@ const AdminDashboard = () => {
     },
     sidebar: {
       width: "220px",
-      backgroundColor: "#007bffff", // Deep Blue
+      backgroundColor: "#007bffff", 
       color: "#fff",
       padding: "20px 10px",
     },
@@ -37,7 +37,7 @@ const AdminDashboard = () => {
       marginBottom: "10px",
     },
     navItemActive: {
-      backgroundColor: "#1565c0", // Slightly lighter blue
+      backgroundColor: "#1565c0", 
     },
     header: {
       backgroundColor: "#fff",
@@ -48,7 +48,7 @@ const AdminDashboard = () => {
     },
     contentArea: {
       flex: 1,
-      backgroundColor: "#f5faff", // Very light blue/white
+      backgroundColor: "#f5faff", 
       display: "flex",
       flexDirection: "column",
     },
@@ -62,7 +62,7 @@ const AdminDashboard = () => {
 
   return (
     <div style={styles.layout}>
-      {/* Sidebar */}
+   
       <div style={styles.sidebar}>
         <h2 style={{ textAlign: "center", marginBottom: "30px" }}>Admin</h2>
         {pages.map((page) => (
@@ -79,7 +79,7 @@ const AdminDashboard = () => {
         ))}
       </div>
 
-      {/* Main Area */}
+
       <div style={styles.contentArea}>
         <div style={styles.header}>
           {activePage}{" "}

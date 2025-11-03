@@ -9,7 +9,7 @@ import Contact from "./pages/Contact";
 import Setting from "./pages/Setting";
 import "./pages/Style.css";
 import DashBoard from "./Components/DashBoard";
-import Viewcarts from "./pages/viewcarts";
+import Viewcarts from "./pages/Viewcarts";
 import AdminDashboard from "./pages/AdminDashboard";
 import Footer from "./Components/Footer";
 

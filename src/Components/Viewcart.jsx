@@ -3,7 +3,7 @@ import { myContext } from "../App";
 import { MdOutlineCancel } from "react-icons/md";
 
 const outerContainerStyle = {
-  background: "linear-gradient(135deg, #e3f2fd, #bbdefb)", // Soft gradient
+  background: "linear-gradient(135deg, #e3f2fd, #bbdefb)", 
   minHeight: "100vh",
   padding: "40px 20px",
   display: "flex",

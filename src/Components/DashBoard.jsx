@@ -35,13 +35,13 @@ const DashBoard = () => {
              < FaShoppingCart onClick={()=>navi('/Viewcarts')}/>
           </div>
         </div>
-        {/* main content */}
+     
         <div>
            <UserProduct/>
         </div>
 
       </div>
-      {/* footer container */}
+  
       <div >
         <Footer/>
       </div>

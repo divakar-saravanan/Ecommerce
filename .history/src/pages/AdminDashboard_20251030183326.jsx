@@ -62,7 +62,7 @@ const AdminDashboard = () => {
 
   return (
     <div style={styles.layout}>
-
+   
       <div style={styles.sidebar}>
         <h2 style={{ textAlign: "center", marginBottom: "30px" }}>Admin</h2>
         {pages.map((page) => (
@@ -78,6 +78,7 @@ const AdminDashboard = () => {
           </div>
         ))}
       </div>
+
 
       <div style={styles.contentArea}>
         <div style={styles.header}>

@@ -13,12 +13,12 @@ const DashBoard = () => {
 
   return (
     <div>
-  
+      {/* nav-container */}
       <div>
         <Navbar/>
       </div>
       <div>
-    
+        {/* search-container */}
         <div style={{display:'flex',flexDirection:'row', justifyContent:'space-around',alignItems:'center',backgroundColor:'#007bff4f'}}>
           <div >
             <Searchbar/>
@@ -35,13 +35,13 @@ const DashBoard = () => {
              < FaShoppingCart onClick={()=>navi('/Viewcarts')}/>
           </div>
         </div>
-        
+        {/* main content */}
         <div>
            <UserProduct/>
         </div>
 
       </div>
-      
+  
       <div >
         <Footer/>
       </div>

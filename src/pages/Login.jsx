@@ -26,12 +26,12 @@ const Login = () => {
       return;
     }
 
-    // ✅ Login success
+
     setMsg("");
     navi("/Home");
   };
 
-  // 🔷 Same style as Signup
+
   const containerStyle = {
     background: "linear-gradient(to right, #a1c4fd, #c2e9fb)",
     minHeight: "100vh",
