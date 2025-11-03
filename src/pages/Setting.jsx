@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from '../Components/Navbar'
-import SettingDashboard from '../Components/SettingDashboard'
+import Settingdashboard from '../Components/Settingdashboard'
 import Footer from '../Components/Footer'
 
 
@@ -10,7 +10,7 @@ const Setting = () => {
     <div>
 
         <Navbar/>
-<SettingDashboard/>
+<Settingdashboard/>
        <Footer/>
     </div>
   )
