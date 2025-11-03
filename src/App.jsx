@@ -9,7 +9,7 @@ import Contact from "./pages/Contact";
 import Setting from "./pages/Setting";
 import "./pages/Style.css";
 import DashBoard from "./Components/DashBoard";
-import Viewcarts from "./pages/Viewcarts";
+import Viewcart from "./pages/Viewcart";
 import AdminDashboard from "./pages/AdminDashboard";
 import Footer from "./Components/Footer";
 
@@ -58,7 +58,7 @@ const App = () => {
             <Route path="/Contact" element={<Contact />} />
             <Route path="/Setting" element={<Setting />} />
             <Route path="/DashBoard" element={<DashBoard />} />
-            <Route path="/Viewcarts" element={<Viewcarts />} />
+            <Route path="/Viewcart" element={<Viewcart />} />
             <Route path="/AdminDashboard" element={<AdminDashboard />} />
             <Route path="/Footer" element={<Footer/>}/>
           </Routes>

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Navbar from "../Components/Navbar";
-import Viewcart from "../Components/viewcart";
+import Viewcart from "../Components/Viewcart";
 import Footer from "../Components/Footer";
 import './Style.css'
 import Checkoutform from "../Components/Checkoutform";
